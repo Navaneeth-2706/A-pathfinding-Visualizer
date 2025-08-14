@@ -1,8 +1,8 @@
-A* Pathfinding Visualizer (Pygame)
+A* Pathfinding Visualizer (Pygame):-
 An interactive visualization of the A* pathfinding algorithm, built in Python with Pygame.
 Place a start and end point, draw barriers, and watch the algorithm find the shortest path in real time.
 
-Features
+Features:-
 - Visualizes the A* algorithm step-by-step.
 - Fully interactive grid:
   - Left-click to place:
@@ -13,9 +13,9 @@ Features
 - Spacebar → Run the A* search.
 - C key → Clear the grid and reset.
 
-How It Works
+How It Works:-
 - Each square in the grid is a Spot object with position, color, and neighbor data.
-- Uses:
+- Algorithm and Technique Used
   - g_score → cost from start node to the current node.
   - f_score → estimated total cost (g_score + heuristic).
   - Manhattan distance as the heuristic.
