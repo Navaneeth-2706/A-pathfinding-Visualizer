@@ -9,7 +9,7 @@ Features:-
      - 1st click → Start node (orange)
      - 2nd click → End node (turquoise)
      - Further clicks → Barriers (black)
-  - Right-click to remove any placed node/barrier.
+  - Right-click to reset any cell (including start/end/barrier).
 - Spacebar → Run the A* search.
 - C key → Clear the grid and reset.
 
