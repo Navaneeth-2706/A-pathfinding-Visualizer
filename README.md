@@ -1,6 +1,6 @@
 A* Pathfinding Visualizer (Pygame):-
-An interactive visualization of the A* pathfinding algorithm, built in Python with Pygame.
-Place a start and end point, draw barriers, and watch the algorithm find the shortest path in real time.
+- An interactive visualization of the A* pathfinding algorithm, built in Python with Pygame.
+- Place a start and end point, draw barriers, and watch the algorithm find the shortest path in real time.
 
 Features:-
 - Visualizes the A* algorithm step-by-step.
